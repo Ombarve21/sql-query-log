@@ -1,4 +1,3 @@
-# sql-query-log
 
 # SQL query log
 
